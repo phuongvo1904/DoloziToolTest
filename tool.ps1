@@ -2,27 +2,24 @@
 
 function Show-Menu {
     Write-Host "=============================" -ForegroundColor Cyan
-    Write-Host "      TOOL CƠ BẢN"
+    Write-Host "      Ai Đẹp Trai Nhất Dolozi"
     Write-Host "============================="
-    Write-Host "1. Xem thông tin hệ thống"
-    Write-Host "2. Xóa file tạm"
+    Write-Host "1. An"
+    Write-Host "2. Phương"
     Write-Host "3. Thoát"
 }
 
 function System-Info {
-    Write-Host "`nThông tin hệ thống:`n" -ForegroundColor Yellow
-    Get-ComputerInfo | Select-Object OSName, OSVersion, CsUserName
+    Write-Host "`Thằng An này tuổi lồn ní ơi`n"
 }
 
 function Clean-Temp {
-    Write-Host "`nĐang xóa file tạm..." -ForegroundColor Yellow
-    Remove-Item "$env:TEMP\*" -Recurse -Force -ErrorAction SilentlyContinue
-    Write-Host "Đã xóa xong!" -ForegroundColor Green
+    Write-Host "`n Phương đẹp nhất rồi éo bàn cãi được"
 }
 
 do {
     Show-Menu
-    $choice = Read-Host "Chọn chức năng"
+    $choice = Read-Host "Chọn Người đẹp nhất"
 
     switch ($choice) {
         "1" { System-Info }
